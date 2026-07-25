@@ -1,0 +1,19 @@
+# Basura del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.probar
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Descargas de Netlify
+*.zip
+
+# Respaldos
+*.old
+*.bak
+index-*.old
